@@ -1,0 +1,4 @@
+
+Image: C:/Users/vamsi/Downloads/Figure_4.png
+Caption: this is a graph showing the number of people who have been selected for a job
+--------------------------------------------------------------------------------
